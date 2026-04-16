@@ -1,0 +1,16 @@
+{
+  "categories": [
+    {
+      "Category": "Office Supplies",
+      "Sub_Categories": [ "Paper", "Binders", "Labels", "Storage", "Art", "Fasteners", "Envelopes", "Appliances" ]
+    },
+    {
+      "Category": "Furniture",
+      "Sub_Categories": [ "Chairs", "Furnishings", "Bookcases" ]
+    },
+    {
+      "Category": "Technology",
+      "Sub_Categories": [ "Phones", "Accessories" ]
+    }
+  ]
+}

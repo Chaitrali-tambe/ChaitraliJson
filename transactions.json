@@ -1,0 +1,324 @@
+{
+  "transactions": [
+    {
+      "Order_ID": "US-2023-103800",
+      "Product_ID": "OFF-PA-10000174",
+      "Sales": 16.448,
+      "Quantity": 2,
+      "Discount": 0.2,
+      "Profit": 5.5512
+    },
+    {
+      "Order_ID": "US-2023-112326",
+      "Product_ID": "OFF-BI-10004094",
+      "Sales": 3.54,
+      "Quantity": 2,
+      "Discount": 0.8,
+      "Profit": -5.487
+    },
+    {
+      "Order_ID": "US-2023-112326",
+      "Product_ID": "OFF-LA-10003223",
+      "Sales": 11.784,
+      "Quantity": 3,
+      "Discount": 0.2,
+      "Profit": 4.2717
+    },
+    {
+      "Order_ID": "US-2023-112326",
+      "Product_ID": "OFF-ST-10002743",
+      "Sales": 272.736,
+      "Quantity": 3,
+      "Discount": 0.2,
+      "Profit": -64.7748
+    },
+    {
+      "Order_ID": "US-2023-141817",
+      "Product_ID": "OFF-AR-10003478",
+      "Sales": 19.536,
+      "Quantity": 3,
+      "Discount": 0.2,
+      "Profit": 4.884
+    },
+    {
+      "Order_ID": "US-2023-167199",
+      "Product_ID": "FUR-CH-10004063",
+      "Sales": 2573.82,
+      "Quantity": 9,
+      "Discount": 0,
+      "Profit": 746.4078
+    },
+    {
+      "Order_ID": "US-2023-167199",
+      "Product_ID": "OFF-AR-10001662",
+      "Sales": 5.48,
+      "Quantity": 2,
+      "Discount": 0,
+      "Profit": 1.4796
+    },
+    {
+      "Order_ID": "US-2023-106054",
+      "Product_ID": "OFF-AR-10002399",
+      "Sales": 12.78,
+      "Quantity": 3,
+      "Discount": 0,
+      "Profit": 5.2398
+    },
+    {
+      "Order_ID": "US-2023-167199",
+      "Product_ID": "OFF-BI-10004632",
+      "Sales": 609.98,
+      "Quantity": 2,
+      "Discount": 0,
+      "Profit": 274.491
+    },
+    {
+      "Order_ID": "US-2023-167199",
+      "Product_ID": "OFF-FA-10001883",
+      "Sales": 31.12,
+      "Quantity": 4,
+      "Discount": 0,
+      "Profit": 0.3112
+    },
+    {
+      "Order_ID": "US-2023-167199",
+      "Product_ID": "OFF-PA-10000955",
+      "Sales": 6.54,
+      "Quantity": 1,
+      "Discount": 0,
+      "Profit": 3.0084
+    },
+    {
+      "Order_ID": "US-2023-130813",
+      "Product_ID": "OFF-PA-10002005",
+      "Sales": 19.44,
+      "Quantity": 3,
+      "Discount": 0,
+      "Profit": 9.3312
+    },
+    {
+      "Order_ID": "US-2023-167199",
+      "Product_ID": "TEC-PH-10004539",
+      "Sales": 755.96,
+      "Quantity": 4,
+      "Discount": 0,
+      "Profit": 204.1092
+    },
+    {
+      "Order_ID": "US-2023-167199",
+      "Product_ID": "TEC-PH-10004977",
+      "Sales": 391.98,
+      "Quantity": 2,
+      "Discount": 0,
+      "Profit": 113.6742
+    },
+    {
+      "Order_ID": "US-2023-105417",
+      "Product_ID": "FUR-FU-10004864",
+      "Sales": 76.728,
+      "Quantity": 3,
+      "Discount": 0.6,
+      "Profit": -53.7096
+    },
+    {
+      "Order_ID": "US-2023-105417",
+      "Product_ID": "OFF-BI-10003708",
+      "Sales": 10.43,
+      "Quantity": 7,
+      "Discount": 0.8,
+      "Profit": -18.2525
+    },
+    {
+      "Order_ID": "US-2023-135405",
+      "Product_ID": "OFF-AR-10004078",
+      "Sales": 9.344,
+      "Quantity": 2,
+      "Discount": 0.2,
+      "Profit": 1.168
+    },
+    {
+      "Order_ID": "US-2023-135405",
+      "Product_ID": "TEC-AC-10001266",
+      "Sales": 31.2,
+      "Quantity": 3,
+      "Discount": 0.2,
+      "Profit": 9.75
+    },
+    {
+      "Order_ID": "US-2023-149020",
+      "Product_ID": "FUR-FU-10000965",
+      "Sales": 51.94,
+      "Quantity": 1,
+      "Discount": 0,
+      "Profit": 21.2954
+    },
+    {
+      "Order_ID": "US-2023-149020",
+      "Product_ID": "OFF-LA-10004272",
+      "Sales": 2.89,
+      "Quantity": 1,
+      "Discount": 0,
+      "Profit": 1.3583
+    },
+    {
+      "Order_ID": "US-2023-130092",
+      "Product_ID": "FUR-FU-10000010",
+      "Sales": 9.94,
+      "Quantity": 2,
+      "Discount": 0,
+      "Profit": 3.0814
+    },
+    {
+      "Order_ID": "US-2023-157147",
+      "Product_ID": "FUR-BO-10003034",
+      "Sales": 333.999,
+      "Quantity": 3,
+      "Discount": 0.15,
+      "Profit": 3.9294
+    },
+    {
+      "Order_ID": "US-2023-109232",
+      "Product_ID": "FUR-CH-10000422",
+      "Sales": 545.94,
+      "Quantity": 6,
+      "Discount": 0,
+      "Profit": 87.3504
+    },
+    {
+      "Order_ID": "US-2023-157147",
+      "Product_ID": "OFF-AR-10003514",
+      "Sales": 19.9,
+      "Quantity": 5,
+      "Discount": 0,
+      "Profit": 6.567
+    },
+    {
+      "Order_ID": "US-2023-118192",
+      "Product_ID": "OFF-BI-10003476",
+      "Sales": 3.438,
+      "Quantity": 2,
+      "Discount": 0.7,
+      "Profit": -2.5212
+    },
+    {
+      "Order_ID": "US-2023-162775",
+      "Product_ID": "OFF-BI-10004187",
+      "Sales": 5.64,
+      "Quantity": 3,
+      "Discount": 0,
+      "Profit": 2.7072
+    },
+    {
+      "Order_ID": "US-2023-162775",
+      "Product_ID": "OFF-EN-10001532",
+      "Sales": 50.94,
+      "Quantity": 3,
+      "Discount": 0,
+      "Profit": 25.47
+    },
+    {
+      "Order_ID": "US-2023-162775",
+      "Product_ID": "OFF-EN-10001990",
+      "Sales": 11.36,
+      "Quantity": 2,
+      "Discount": 0,
+      "Profit": 5.3392
+    },
+    {
+      "Order_ID": "US-2023-118192",
+      "Product_ID": "OFF-PA-10002947",
+      "Sales": 37.408,
+      "Quantity": 7,
+      "Discount": 0.2,
+      "Profit": 13.0928
+    },
+    {
+      "Order_ID": "US-2023-162775",
+      "Product_ID": "OFF-ST-10000025",
+      "Sales": 572.58,
+      "Quantity": 6,
+      "Discount": 0,
+      "Profit": 34.3548
+    },
+    {
+      "Order_ID": "US-2023-157147",
+      "Product_ID": "OFF-ST-10000078",
+      "Sales": 1325.85,
+      "Quantity": 5,
+      "Discount": 0,
+      "Profit": 238.653
+    },
+    {
+      "Order_ID": "US-2023-162775",
+      "Product_ID": "TEC-AC-10003174",
+      "Sales": 646.74,
+      "Quantity": 6,
+      "Discount": 0,
+      "Profit": 258.696
+    },
+    {
+      "Order_ID": "US-2023-149524",
+      "Product_ID": "FUR-BO-10003433",
+      "Sales": 61.96,
+      "Quantity": 4,
+      "Discount": 0.5,
+      "Profit": -53.2856
+    },
+    {
+      "Order_ID": "US-2023-103366",
+      "Product_ID": "TEC-AC-10003628",
+      "Sales": 149.95,
+      "Quantity": 5,
+      "Discount": 0,
+      "Profit": 65.978
+    },
+    {
+      "Order_ID": "US-2023-115791",
+      "Product_ID": "FUR-FU-10001095",
+      "Sales": 127.104,
+      "Quantity": 6,
+      "Discount": 0.2,
+      "Profit": 28.5984
+    },
+    {
+      "Order_ID": "US-2023-115791",
+      "Product_ID": "OFF-BI-10001575",
+      "Sales": 18.588,
+      "Quantity": 2,
+      "Discount": 0.7,
+      "Profit": -13.6312
+    },
+    {
+      "Order_ID": "US-2023-115791",
+      "Product_ID": "OFF-LA-10001074",
+      "Sales": 30.072,
+      "Quantity": 3,
+      "Discount": 0.2,
+      "Profit": 10.1493
+    },
+    {
+      "Order_ID": "US-2023-115791",
+      "Product_ID": "TEC-PH-10004614",
+      "Sales": 124.2,
+      "Quantity": 3,
+      "Discount": 0.4,
+      "Profit": -31.05
+    },
+    {
+      "Order_ID": "US-2023-123477",
+      "Product_ID": "OFF-AP-10000692",
+      "Sales": 64.864,
+      "Quantity": 4,
+      "Discount": 0.2,
+      "Profit": 6.4864
+    },
+    {
+      "Order_ID": "US-2023-146591",
+      "Product_ID": "FUR-BO-10001972",
+      "Sales": 181.47,
+      "Quantity": 5,
+      "Discount": 0.7,
+      "Profit": -320.597
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "locations": [
+    {
+      "Country_Region": "United States",
+      "City": "Houston",
+      "State_Province": "Texas",
+      "Postal_Code": 77095,
+      "Region": "Central"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Naperville",
+      "State_Province": "Illinois",
+      "Postal_Code": 60540,
+      "Region": "Central"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Philadelphia",
+      "State_Province": "Pennsylvania",
+      "Postal_Code": 19143,
+      "Region": "East"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Henderson",
+      "State_Province": "Kentucky",
+      "Postal_Code": 42420,
+      "Region": "South"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Athens",
+      "State_Province": "Georgia",
+      "Postal_Code": 30605,
+      "Region": "South"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Los Angeles",
+      "State_Province": "California",
+      "Postal_Code": 90049,
+      "Region": "West"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Huntsville",
+      "State_Province": "Texas",
+      "Postal_Code": 77340,
+      "Region": "Central"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Laredo",
+      "State_Province": "Texas",
+      "Postal_Code": 78041,
+      "Region": "Central"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Springfield",
+      "State_Province": "Virginia",
+      "Postal_Code": 22153,
+      "Region": "South"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Dover",
+      "State_Province": "Delaware",
+      "Postal_Code": 19901,
+      "Region": "East"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "San Francisco",
+      "State_Province": "California",
+      "Postal_Code": 94109,
+      "Region": "West"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Mount Pleasant",
+      "State_Province": "South Carolina",
+      "Postal_Code": 29464,
+      "Region": "South"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Newark",
+      "State_Province": "Ohio",
+      "Postal_Code": 43055,
+      "Region": "East"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Bossier City",
+      "State_Province": "Louisiana",
+      "Postal_Code": 71111,
+      "Region": "South"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Philadelphia",
+      "State_Province": "Pennsylvania",
+      "Postal_Code": 19140,
+      "Region": "East"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Roswell",
+      "State_Province": "Georgia",
+      "Postal_Code": 30076,
+      "Region": "South"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Philadelphia",
+      "State_Province": "Pennsylvania",
+      "Postal_Code": 19134,
+      "Region": "East"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Springfield",
+      "State_Province": "Oregon",
+      "Postal_Code": 97477,
+      "Region": "West"
+    },
+    {
+      "Country_Region": "United States",
+      "City": "Scottsdale",
+      "State_Province": "Arizona",
+      "Postal_Code": 85254,
+      "Region": "West"
+    }
+  ]
+}

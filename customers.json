@@ -1,0 +1,99 @@
+{
+  "customers": [
+    {
+      "Customer_ID": "DP-13000",
+      "Customer_Name": "Darren Powers",
+      "Segment": "Consumer"
+    },
+    {
+      "Customer_ID": "PO-19195",
+      "Customer_Name": "Phillina Ober",
+      "Segment": "Home Office"
+    },
+    {
+      "Customer_ID": "MB-18085",
+      "Customer_Name": "Mick Brown",
+      "Segment": "Consumer"
+    },
+    {
+      "Customer_ID": "ME-17320",
+      "Customer_Name": "Maria Etezadi",
+      "Segment": "Home Office"
+    },
+    {
+      "Customer_ID": "JO-15145",
+      "Customer_Name": "Jack O'Briant",
+      "Segment": "Corporate"
+    },
+    {
+      "Customer_ID": "LS-17230",
+      "Customer_Name": "Lycoris Saunders",
+      "Segment": "Consumer"
+    },
+    {
+      "Customer_ID": "VS-21820",
+      "Customer_Name": "Vivek Sundaresam",
+      "Segment": "Consumer"
+    },
+    {
+      "Customer_ID": "MS-17830",
+      "Customer_Name": "Melanie Seite",
+      "Segment": "Consumer"
+    },
+    {
+      "Customer_ID": "AJ-10780",
+      "Customer_Name": "Anthony Jacobs",
+      "Segment": "Corporate"
+    },
+    {
+      "Customer_ID": "SV-20365",
+      "Customer_Name": "Seth Vernon",
+      "Segment": "Consumer"
+    },
+    {
+      "Customer_ID": "BD-11605",
+      "Customer_Name": "Brian Dahlen",
+      "Segment": "Consumer"
+    },
+    {
+      "Customer_ID": "ND-18370",
+      "Customer_Name": "Natalie DeCherney",
+      "Segment": "Consumer"
+    },
+    {
+      "Customer_ID": "MM-17920",
+      "Customer_Name": "Michael Moore",
+      "Segment": "Consumer"
+    },
+    {
+      "Customer_ID": "CS-12250",
+      "Customer_Name": "Chris Selesnick",
+      "Segment": "Corporate"
+    },
+    {
+      "Customer_ID": "BS-11590",
+      "Customer_Name": "Brendan Sweed",
+      "Segment": "Corporate"
+    },
+    {
+      "Customer_ID": "EH-13990",
+      "Customer_Name": "Erica Hackney",
+      "Segment": "Consumer"
+    },
+    {
+      "Customer_ID": "DL-13315",
+      "Customer_Name": "Delfina Latchford",
+      "Segment": "Consumer"
+    },
+    {
+      "Customer_ID": "DW-13195",
+      "Customer_Name": "David Wiener",
+      "Segment": "Corporate"
+    },
+    {
+      "Customer_ID": "TS-21340",
+      "Customer_Name": "Toby Swindell",
+      "Segment": "Consumer"
+    }
+  ]
+}
